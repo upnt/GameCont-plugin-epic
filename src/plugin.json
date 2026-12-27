@@ -1,0 +1,10 @@
+{
+  "id": "epic",
+  "name": "Epic Games",
+  "version": "1.0.0",
+  "category": "store",
+  "description": "Epic Games Launcher でインストールしたゲームを見つけ、ランチャーを通して起動します。",
+  "author": "upnt",
+  "apiVersion": 1,
+  "assembly": "GameCont.Plugin.Epic.dll"
+}
